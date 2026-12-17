@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>ОШ „Вук Караџић“ Врање</title>
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@600;800&family=Manrope:wght@400;500;700&display=swap&subset=cyrillic" rel="stylesheet">
+<style>
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);--bg:#f5f1e8;--card:#fff;--ink:#16130f;--mut:#6a645a;--line:#16130f;--c1:#ff5a3c;--c2:#ffc933;--c3:#3ddc97;--c4:#6ec3ff}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--bg:#14110e;--card:#1f1b16;--ink:#f5f1e8;--mut:#a39c8e;--line:#f5f1e8}}
+:root[data-theme="dark"]{color-scheme:dark;--bg:#14110e;--card:#1f1b16;--ink:#f5f1e8;--mut:#a39c8e;--line:#f5f1e8}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Manrope,system-ui,sans-serif}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:50}
+h1,h2,h3{font-family:Unbounded,sans-serif;line-height:1.15;margin:0 0 .5em;letter-spacing:-.02em}a{color:inherit}
+.w{max-width:1100px;margin:0 auto;padding:0 18px}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:40;padding:12px 0;background:var(--bg)}
+.pill{display:flex;align-items:center;gap:8px;border:2px solid var(--line);border-radius:99px;background:var(--card);padding:6px 6px 6px 16px;box-shadow:4px 4px 0 var(--line)}
+.brand{font:800 15px Unbounded;text-decoration:none;white-space:nowrap;display:flex;gap:8px;align-items:center}
+.brand b{width:26px;height:26px;border-radius:50%;background:var(--c1);display:grid;place-items:center;color:#fff;font-size:13px}
+nav{display:flex;gap:2px;margin-left:auto;overflow-x:auto;scrollbar-width:none}
+nav a{padding:8px 12px;border-radius:99px;text-decoration:none;font-weight:700;font-size:13px;white-space:nowrap}
+nav a:hover{background:var(--c2);color:#16130f}nav a.on{background:var(--ink);color:var(--bg)}
+@media(max-width:700px){.brand span{display:none}}
+main{padding:28px 0 60px;min-height:70vh}
+.hero{display:grid;grid-template-columns:1.3fr 1fr;gap:18px}@media(max-width:800px){.hero{grid-template-columns:1fr}}
+.box{border:2px solid var(--line);border-radius:22px;padding:22px;background:var(--card);box-shadow:5px 5px 0 var(--line)}
+.big{background:var(--c2);color:#16130f}.big h1{font-size:clamp(26px,5vw,48px);font-weight:800}.big p{font-size:18px;font-weight:500}
+.btn{display:inline-block;border:2px solid #16130f;background:#16130f;color:#fff;padding:9px 18px;border-radius:99px;font-weight:700;text-decoration:none;font-size:14px;margin:2px 0}
+.btn.alt{background:transparent;color:inherit;border-color:currentColor}
+.alert{background:var(--c1);color:#fff}.alert h3{font-size:18px}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px;margin-top:18px}
+.tile{border:2px solid var(--line);border-radius:20px;padding:16px;text-decoration:none;font:800 14px Unbounded;display:flex;flex-direction:column;gap:16px;min-height:110px;justify-content:space-between;box-shadow:4px 4px 0 var(--line);transition:.12s;color:#16130f}
+.tile:hover{transform:translate(-2px,-2px);box-shadow:7px 7px 0 var(--line)}.tile span{font-size:28px}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:14px;margin-top:18px}
+.facts div{border:2px solid var(--line);border-radius:18px;padding:14px;text-align:center;background:var(--card)}
+.facts b{display:block;font:800 28px Unbounded}.facts small{color:var(--mut)}
+.head{margin-bottom:20px}.head h1{font-size:clamp(26px,5vw,44px);font-weight:800}.head p{color:var(--mut);max-width:40em;margin:0}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 16px}
+.chip{border:2px solid var(--line);background:var(--card);color:var(--ink);border-radius:99px;padding:6px 14px;font:700 14px Manrope;cursor:pointer}.chip.on{background:var(--c3);color:#16130f}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:14px}
+.item{display:block;text-decoration:none}.item h3{font-size:15px;margin-bottom:8px}.item p{margin:0 0 8px;color:var(--mut);font-size:14px}
+a.item:hover{transform:translate(-2px,-2px);box-shadow:7px 7px 0 var(--line)}a.item{transition:.12s}
+.tag{display:inline-block;font:700 12px Manrope;padding:2px 10px;border-radius:99px;border:1.5px solid var(--line);margin-bottom:8px;color:#16130f}
+.note{font-size:13px;color:var(--mut);margin:0 0 16px}
+input[type=search]{width:100%;max-width:340px;border:2px solid var(--line);border-radius:99px;padding:10px 16px;font:500 15px Manrope;background:var(--card);color:var(--ink);margin-bottom:14px}
+.scroll{overflow-x:auto}
+table{border-collapse:separate;border-spacing:0;width:100%;border:2px solid var(--line);border-radius:16px;overflow:hidden;background:var(--card)}
+th,td{padding:10px 14px;text-align:left;border-bottom:1px solid var(--mut);font-size:15px}th{background:var(--ink);color:var(--bg)}tr:last-child td{border:0}
+tr.now td{background:var(--c2);color:#16130f;font-weight:800}
+.cal{display:grid;grid-template-columns:repeat(7,1fr);gap:6px}
+.cal div{min-height:62px;border:2px solid var(--line);border-radius:12px;padding:5px;font-weight:700;font-size:14px;background:var(--card)}
+.cal .h{min-height:0;border:0;background:none;text-align:center;color:var(--mut);font-size:12px;padding:0}.cal .z{border:0;background:none}
+.cal .we{background:var(--bg);color:var(--mut)}.cal .ev{background:var(--c1);color:#fff}.cal small{display:block;font-size:10px;line-height:1.15;font-weight:700}
+@media(max-width:600px){.cal small{display:none}.cal div{min-height:44px}}
+.nav2{display:flex;align-items:center;justify-content:space-between;margin-bottom:12px}.nav2 h3{margin:0}
+.tl{border-left:3px solid var(--line);padding-left:20px;margin-left:8px}.tl div{margin-bottom:20px;position:relative}
+.tl div::before{content:"";position:absolute;left:-30px;top:6px;width:14px;height:14px;border-radius:50%;background:var(--c1);border:2px solid var(--line)}.tl b{font:800 22px Unbounded}
+.cal .cd{background:var(--ink);color:var(--bg)}.cal .cv{background:var(--c2);color:#16130f}.cal .cx,.cal .ck{background:var(--c1);color:#fff}.cal .cr{border-style:dashed;background:var(--card)}.cal .ct{background:var(--c4);color:#16130f}.cal .cn{background:var(--c3);color:#16130f}.cal .ci{background:#b9a6ff;color:#16130f}.cal .cg{background:var(--bg);color:var(--mut)}
+.lg{display:flex;flex-wrap:wrap;gap:8px 14px;font-size:13px;margin-top:14px}.lg i{display:inline-block;width:14px;height:14px;border:2px solid var(--line);border-radius:4px;vertical-align:-2px;margin-right:5px}
+footer{border-top:2px solid var(--line);padding:26px 0}.fg{display:flex;gap:30px;flex-wrap:wrap;justify-content:space-between;font-size:14px}
+</style>
+</head>
+<body>
+<header><div class="w"><div class="pill"><a class="brand" href="#pocetna"><b>В</b><span>Вук Караџић</span></a><nav id="nav"></nav></div></div></header>
+<main><div class="w" id="app"></div></main>
+<footer><div class="w fg"><div><b>ОШ „Вук Караџић“</b><br>Пионирска 5, 17500 Врање</div><div>+381 17 423-583<br>+381 17 400-630</div><div>Понедељак–петак<br>8,00 до 19,15</div></div></footer>
+<script>
+var B="https://vukskola.edu.rs/wp-content/uploads/",SITE="https://vukskola.edu.rs/";
+var FB="https://www.facebook.com/p/%D0%9E%D0%A8-%D0%92%D1%83%D0%BA-%D0%9A%D0%B0%D1%80%D0%B0%D1%9F%D0%B8%D1%9B-%D0%92%D1%80%D0%B0%D1%9A%D0%B5-61565664094932/";
+var PAGES=[["pocetna","Почетна"],["rasporedi","Распореди"],["kalendar","Календар"],["oglasna-tabla","Огласна табла"],["udzbenici","Уџбеници"],["preuzimanja","Преузимања"],["mladi-novinari","Млади новинари"],["dezurstvo","Дежурство"],["aktuelnosti","Актуелности"],["o-skoli","О школи"]];
+var COL={"Извештаји и планови":"#6ec3ff","Правилници":"#ffc933","Уџбеници":"#3ddc97","Статут и подаци":"#ff9ec4"};
+var DOCS=[
+["Извештаји и планови","Летопис за школску 2025–26.","2026/10/Letopis-2025-2026.pdf"],
+["Извештаји и планови","План за унапређивање квалитета рада 2026–27.","2026/06/plan-za-unapredjivanje-za-2026-27.pdf"],
+["Извештаји и планови","Извештај самовредновања 2025–26.","2026/06/izvestaj-samovrednovanja-2025-26.pdf"],
+["Извештаји и планови","План управљања ризицима — родна равноправност 2023.","2024/01/Plan-rodna-ravnopravnost-2023.pdf"],
+["Извештаји и планови","Одлука: измена плана јавних набавки 2023.","2023/08/Izmena-plana-JN-za-2023.pdf"],
+["Правилници","Правилник о похваљивању и награђивању 2026.","2026/11/Pravilnik-o-pohvaljivanju-2026.pdf"],
+["Правилници","Правилник о васпитно-дисциплинској одговорности ученика 2026.","2026/11/Pravilnik-disciplinska-odgovornost-ucenika-sa-izmenama-i-dopunama-2026.pdf"],
+["Правилници","Правилник о оцењивању, фебруар 2024.","2024/04/Pravilnik-ocenjeivanje-2024-feb.pdf"],
+["Правилници","Правилник о употреби мобилног телефона у школи","2023/05/Pravilnik_mobilniT_2023.pdf"],
+["Правилници","Правилник о друштвено-корисном, односно хуманитарном раду","2022/04/Pravilnik-drustveno-korisni-rad-2022.docx"],
+["Правилници","Правилник стандарда квалитета рада установе","2022/04/Pravilnik-kvaliteta-rada-2022.docx"],
+["Правилници","Правилник о вредновању квалитета рада установе","2022/04/Pravilnik-kvaliteta-ustanove-2022.docx"],
+["Правилници","Правилник о стручно-педагошком надзору","2022/04/Pravinik-nadzor-2022.docx"],
+["Уџбеници","Одлука о избору уџбеника за 4. и 8. разред","2026/04/Odluka-o-izboru-udzbenika-4-i-8-razred-2026.pdf"],
+["Уџбеници","Обавештење о почетку избора уџбеника за 4. и 8. разред","2026/02/Sprovodjenje-izbora-udzbenika-2026.pdf"],
+["Уџбеници","Избор уџбеника за 2. и 6. разред (2025/26)","2024/04/Izbor-udzbenika-za-2-i-6-razred.pdf"],
+["Статут и подаци","Статут школе","2022/09/Statut_2022.pdf"],
+["Статут и подаци","Анекс Статута, 17.10.2022.","2023/04/aneks-statuta-2022.pdf"],
+["Статут и подаци","Лице за заштиту података","2022/12/LICE-ZA-ZASTITU-PODATAKA-2022.pdf"],
+["Статут и подаци","Generali — обавештење о обради података 2025.","2025/01/Generali-2025-Obavestenje-o-obradi-podataka-o-licnosti.pdf"]];
+var DL={"Настава":["Образац за оперативне планове","Правилник о стандардима образовних постигнућа (2024.)","Педагошке напомене за припрему часа","Календар такмичења 2025–26.","Образац за праћење часа","ИОП обрасци","Документ о вредновању стручног усавршавања"],
+"Портфолио":["Образац радне биографије","Образац личног плана професионалног развоја","Образац портфолиа"],
+"Закони и правилници":["Закон о основама система образовања и васпитања","Закон о основном образовању и васпитању","Закон о раду","Посебан колективни уговор у просвети","Правилник о оцењивању","Правилник о протоколу поступања у одговору на насиље","Правилник о заштити података о личности","Правилник о вођењу школских евиденција","Правилник о сталном стручном усавршавању","Статут школе"],
+"Информатика":["5. разред — вежбе и логички задаци","7. разред — историјски извори, PyGame шаблон","8. разред — Excel вежбе, Jupyter, отворени подаци"]};
+var NEWS=[["01.06.2025.","Спорт","Ања Тасић (VI/2) прва на Регионалном такмичењу у стоном тенису."],
+["16.05.2025.","Спорт","Сребрна медаља на Републичком такмичењу у кошарци!"],
+["09.05.2025.","Школа","Ученици 3/1 организовали хуману акцију за другарицу из одељења."],
+["23.03.2025.","Спорт","Дуња Арсић (VI/2) — треће место на Државном првенству Србије у алпском скијању."],
+["19.03.2025.","Спорт","Прво место на Међуокружном такмичењу у кошарци и пласман на Републичко."],
+["13.03.2025.","Спорт","Николија Столић (8/2) — трећа у џудоу; прва медаља школе у том спорту."],
+["07.03.2025.","Школа","Ученици одељења 6/5 организовали хуманитарни базар."],
+["31.01.2025.","Школа","Град Врање признао школу као „Спортски колектив — девојчице“."],
+["27.01.2025.","Школа","На Савиндан постављена макета старе школске зграде, порушене 1979."],
+["07.11.2024.","Школа","Свечана приредба „Ти си моје свакојако“ у Позоришту „Бора Станковић“."],
+["07.10.2024.","Школа","Дечија недеља: „Ја сам дете, имам план: Толеранција и љубав за сваки дан“."],
+["02.09.2024.","Школа","Дочек нове генерације првака."],
+["19.05.2024.","Такмичења","Димитрије Јованов (8/3) — трећа награда на Републичком такмичењу из биологије."],
+["13.04.2024.","Такмичења","Вук Спасић (6/5) освојио 100 поена на Државном такмичењу из програмирања."],
+["19.04.2024.","Такмичења","Школа домаћин државног финала HIPPO олимпијаде."]];
+var BELL={"Преподне":[["8:00","8:45"],["8:50","9:35"],["9:50","10:35"],["10:50","11:35"],["11:40","12:25"],["12:30","13:15"],["13:15","14:00"]],"Поподне":[["14:00","14:45"],["14:50","15:35"],["15:50","16:35"],["16:50","17:35"],["17:40","18:25"],["18:30","19:15"],["19:15","20:00"]]};
+var EVold={"2026-10-31":"Први пресек стања","2026-11-10":"Настава по распореду за петак","2026-12-05":"Наставна субота (8. разред)","2027-04-03":"Трећи пресек стања"};
+var S={kat:"Све",sm:"Преподне",nk:"Све",y:2026,m:11,dl:"Све"},V={};
+function head(t,p){return '<div class="head"><h1>'+t+'</h1><p>'+p+'</p></div>'}
+function chips(l,c,f){return '<div class="chips">'+l.map(function(x){return '<button class="chip'+(x==c?' on':'')+'" onclick="'+f+'(\''+x+'\')">'+x+'</button>'}).join('')+'</div>'}
+function card(tag,t,u,col){return '<a class="box item" href="'+u+'"><span class="tag" style="background:'+col+'">'+tag+'</span><h3>'+t+'</h3><b>Отвори →</b></a>'}
+function srch(){return '<input type="search" id="q" placeholder="Претражи…" value="'+(S.q||"")+'" oninput="S.q=this.value;go(true)">'}
+function m2(s){var a=s.split(":");return +a[0]*60+ +a[1]}
+V.pocetna=function(){var c=["#ffc933","#3ddc97","#6ec3ff","#ff9ec4","#b9a6ff","#ffc933","#3ddc97","#6ec3ff"],ic=["🗓️","📅","📌","📚","⬇️","✍️","🧑‍🏫","📰"];
+return '<div class="hero"><div class="box big"><h1>Инспирација деце за самоуверену и успешну будућност.</h1><p>Најстарија школа у Врању. Највећа у региону. Буди и ти део веселе дружине!</p><a class="btn" href="#rasporedi">Распореди</a> <a class="btn alt" href="#o-skoli">О школи</a></div><div class="box alert"><small>ОБАВЕШТЕЊЕ</small><h3>Наставна субота, 5. децембар 2026.</h3><p>За ученике 8. разреда, због надокнаде дана за екскурзију. Настава по распореду за СРЕДУ, од 8,00 h.</p><small>Директор Бранимир Стошић</small></div></div><div class="tiles">'+PAGES.slice(1,9).map(function(x,i){return '<a class="tile" style="background:'+c[i]+'" href="#'+x[0]+'"><span>'+ic[i]+'</span>'+x[1]+'</a>'}).join('')+'</div><div class="facts"><div><b>~1100</b><small>ученика</small></div><div><b>70+</b><small>наставника</small></div><div><b>1910</b><small>нова зграда</small></div><div><b>1980</b><small>данашња зграда</small></div></div>'};
+V.rasporedi=function(){var d=new Date(),n=d.getHours()*60+d.getMinutes(),wk=d.getDay()>0&&d.getDay()<6||(d.getDate()==5&&d.getMonth()==11&&d.getFullYear()==2026);
+var rows=BELL[S.sm].map(function(p,i){var on=wk&&n>=m2(p[0])&&n<m2(p[1]);return '<tr'+(on?' class="now"':'')+'><td>'+(i+1)+'. час'+(on?' ● сада':'')+'</td><td>'+p[0]+'</td><td>'+p[1]+'</td></tr>'}).join("");
+return head("Распореди","Распореди часова, звона и одељења за школску 2026/27.")+'<div class="grid">'+card("5. и 7. разред","Распоред часова","https://raspored.rs/pub/?pid=hjqm","#ffc933")+card("6. и 8. разред","Распоред часова","https://raspored.rs/pub/?pid=jowd","#3ddc97")+card("PDF","Подела предмета по одељењима и групама",B+"2026/08/podela-casova-po-odeljenjima-i-grupama-26-27.pdf","#6ec3ff")+card("PDF","Подела задужења по секцијама",B+"2026/08/sekcije-26-27.pdf","#ff9ec4")+card("PDF","Распоред по учионицама (5–8)",B+"2026/08/raspored-ucionice-26-27.pdf","#b9a6ff")+card("Писане провере","1–4. разред, 1. полугодиште",B+"2026/10/Raspored-pisanih-provera-26-27-1-4-razred.pdf","#ffc933")+card("Писане провере","5–8. разред, 1. полугодиште",B+"2026/10/Raspored-pisanih-provera-26-27-5-8-razred.pdf","#3ddc97")+'</div><h2 style="margin-top:34px">Распоред звона</h2><p class="note">Непарни разреди почињу у 8:00, парни (осим млађих) у 14:00. Тренутни час је означен.</p>'+chips(["Преподне","Поподне"],S.sm,"setS")+'<div class="scroll"><table><tr><th>Час</th><th>Почетак</th><th>Крај</th></tr>'+rows+'</table></div>'};
+V.kalendarOld=function(){var y=S.y,m=S.m,mn=["Јануар","Фебруар","Март","Април","Мај","Јун","Јул","Август","Септембар","Октобар","Новембар","Децембар"],off=(new Date(y,m,1).getDay()+6)%7,dim=new Date(y,m+1,0).getDate(),c="",ev=[];
+for(var i=0;i<off;i++)c+='<div class="z"></div>';
+for(var d=1;d<=dim;d++){var k=y+"-"+(m+1)+"-"+d,e=EV[k],w=(off+d-1)%7>4;if(e)ev.push(d+". "+mn[m].toLowerCase()+" — "+e);c+='<div class="'+(e?'ev':w?'we':'')+'">'+d+(e?'<small>'+e+'</small>':'')+'</div>'}
+return head("Календар","Важни датуми школске 2026/27. године.")+'<div class="box"><div class="nav2"><button class="chip" onclick="mv(-1)">←</button><h3>'+mn[m]+' '+y+'.</h3><button class="chip" onclick="mv(1)">→</button></div><div class="cal">'+["П","У","С","Ч","П","С","Н"].map(function(x){return '<div class="h">'+x+'</div>'}).join("")+c+'</div>'+(ev.length?'<p><b>'+ev.join("<br>")+'</b></p>':'')+'</div><p class="note" style="margin-top:14px">Календар такмичења и смотри за 2026/27. налази се на <a href="'+SITE+'kalendar-ministarstva/">страници Календара</a>.</p>'};
+V["oglasna-tabla"]=function(){var q=(S.q||"").toLowerCase(),f=DOCS.filter(function(x){return(S.kat=="Све"||x[0]==S.kat)&&x[1].toLowerCase().indexOf(q)>-1});
+return head("Огласна табла","Одлуке, правилници, планови и извештаји.")+chips(["Све","Извештаји и планови","Правилници","Уџбеници","Статут и подаци"],S.kat,"setK")+srch()+'<div class="grid">'+f.map(function(x){return card(x[0],x[1],B+x[2],COL[x[0]])}).join("")+'</div>'};
+V.udzbenici=function(){return head("Уџбеници","Спискови уџбеника по школским годинама.")+'<div class="hero"><div class="box" style="background:var(--c3);color:#16130f"><span class="tag">2026–2027.</span><h3>Тренутна школска година</h3><p>Спискови за разреде 1–4 и 5–8.</p><a class="btn" href="'+SITE+'udzbenici/">Отвори спискове</a></div><div class="box"><span class="tag" style="background:var(--c2)">2025–2026.</span><h3>Претходна година</h3><p>Спискови за разреде 1–4 и 5–8.</p><a class="btn" href="'+SITE+'udzbenici/">Отвори спискове</a></div></div><h2 style="margin-top:34px">Избор уџбеника</h2><div class="grid">'+DOCS.filter(function(x){return x[0]=="Уџбеници"}).map(function(x){return card(x[0],x[1],B+x[2],COL[x[0]])}).join("")+'</div>'};
+V.preuzimanja=function(){var q=(S.q||"").toLowerCase(),keys=Object.keys(DL);
+return head("Преузимања","Документа, обрасци, закони и материјали за наставу.")+chips(["Све"].concat(keys),S.dl,"setDL")+srch()+keys.filter(function(k){return S.dl=="Све"||S.dl==k}).map(function(k){var l=DL[k].filter(function(t){return t.toLowerCase().indexOf(q)>-1});return l.length?'<h3 style="margin-top:22px">'+k+'</h3><div class="grid">'+l.map(function(t){return card("Документ",t,SITE+"preuzimanja/","#b9a6ff")}).join("")+'</div>':''}).join("")};
+V["mladi-novinari"]=function(){var L=[["2025/26.","2026/10/Letopis-2025-2026.pdf","PDF"],["2024/25.","2025/10/Letopis-24-25.docx","DOCX"],["2022/23.","2023/10/Letopis-2022-2023.pdf","PDF"],["2021/22.","2022/10/LETOPIS-ZA-STAMPU.pdf","PDF"],["2020/21.","2021/10/Letopis-2021.pdf","PDF"]],c=["#ffc933","#3ddc97","#6ec3ff","#ff9ec4","#b9a6ff"];
+return head("Млади новинари","Школски летописи — прича о једној школској години.")+'<div class="grid">'+L.map(function(x,i){return card(x[2],"Летопис "+x[0],B+x[1],c[i])}).join("")+'</div>'};
+V.dezurstvo=function(){return head("Дежурство","Распоред дежурних наставника.")+'<div class="box" style="max-width:520px"><h3>Распоред дежурства</h3><p>Актуелан распоред објављен је на страници школе.</p><a class="btn" href="'+SITE+'dezurstvo/">Отвори распоред</a></div>'};
+V.aktuelnosti=function(){var f=S.nk=="Све"?NEWS:NEWS.filter(function(x){return x[1]==S.nk}),col={"Спорт":"#3ddc97","Школа":"#ffc933","Такмичења":"#6ec3ff"};
+return head("Актуелности","Од школске 2025/26. нови догађаји се редовно објављују на Facebook страници школе.")+'<div class="box alert" style="margin-bottom:20px"><h3>Најновије на Facebook-у</h3><a class="btn" style="background:#fff;color:#16130f;border-color:#fff" href="'+FB+'">Отвори страницу →</a></div><h2>Архива</h2>'+chips(["Све","Спорт","Школа","Такмичења"],S.nk,"setN")+'<div class="grid">'+f.map(function(x){return '<div class="box item"><span class="tag" style="background:'+col[x[1]]+'">'+x[1]+' · '+x[0]+'</span><p style="color:var(--ink);font-size:15px;margin:0">'+x[2]+'</p></div>'}).join("")+'</div>'};
+V["o-skoli"]=function(){return head("О школи","Најстарија, највећа и савремена школа у Врању.")+'<div class="hero"><div class="box"><div class="tl"><div><b>1878.</b><p>Школа ради још пре ослобођења Врања од Турака.</p></div><div><b>1910.</b><p>Почиње рад нове зграде на месту данашње школе.</p></div><div><b>1952.</b><p>Школа добија садашње име.</p></div><div><b>1980.</b><p>Изграђена је данашња зграда.</p></div></div></div><div class="box" style="background:var(--c3);color:#16130f"><h3>Савремена школа</h3><p>Спортска хала, терен са вештачком травом, осветљењем и трибинама, дигитални кабинет, амфитеатар и двориште за летње сцене.</p><p><b>Око 1100 ученика и 70+ наставника, без издвојених јединица.</b></p></div></div>'};
+function setS(v){S.sm=v;go()}function setK(v){S.kat=v;go()}function setN(v){S.nk=v;go()}function setDL(v){S.dl=v;go()}
+var EV={},MN=["Јануар","Фебруар","Март","Април","Мај","Јун","Јул","Август","Септембар","Октобар","Новембар","Децембар"],NAST=[22,22,18,22,9,15,23,21,19,9];
+[[2026,9,1,1,"k","Први наставни дан"],[2026,9,21,21,"v","Верски празник*"],[2026,10,21,21,"r","Празник — обележава се радно"],[2026,10,31,31,"i","Први пресек стања"],[2026,11,10,10,"i","Настава по распореду за петак"],[2026,11,11,11,"d","Дан примирја (државни празник)"],[2026,12,5,5,"i","Наставна субота (8. разред)"],[2026,12,25,25,"v","Божић (католички)*"],[2026,12,30,30,"k","Крај првог полугодишта"],[2026,12,31,31,"g","Распуст"],[2027,1,1,3,"d","Нова година"],[2027,1,4,15,"g","Зимски распуст"],[2027,1,7,7,"v","Божић (православни)*"],[2027,1,27,27,"x","Свети Сава — без наставе"],[2027,2,15,19,"g","Распуст"],[2027,3,9,9,"v","Верски празник*"],[2027,3,19,20,"t","Дани за пробни испит"],[2027,3,26,29,"v","Ускрс (католички)*"],[2027,4,3,3,"i","Трећи пресек стања"],[2027,4,22,22,"r","Празник — обележава се радно"],[2027,4,23,25,"t","Дани за испит"],[2027,4,30,30,"v","Велики петак (православни)*"],[2027,5,1,2,"d","Празник рада / Ускрс (православни)"],[2027,5,3,3,"d","Ускршњи понедељак"],[2027,5,5,7,"n","Недеља сећања и заједништва"],[2027,5,8,9,"t","Дани за испит"],[2027,5,28,28,"k","Означен завршетак наставе"],[2027,6,11,11,"k","Крај другог полугодишта"],[2027,6,14,16,"t","Дани за испит"],[2027,6,28,28,"x","Видовдан — без наставе"]].forEach(function(e){for(var d=e[2];d<=e[3];d++)EV[e[0]+"-"+e[1]+"-"+d]=[e[4],e[5]]});
+V.kalendar=function(){var y=S.y,m=S.m,off=(new Date(y,m,1).getDay()+6)%7,dim=new Date(y,m+1,0).getDate(),c="",seen={},ord=[],i=(y-2026)*12+m-8,k;
+for(k=0;k<off;k++)c+='<div class="z"></div>';
+for(var d=1;d<=dim;d++){var e=EV[y+"-"+(m+1)+"-"+d],w=(off+d-1)%7>4;if(e&&e[0]!="g"){if(!seen[e[1]]){seen[e[1]]=[d,d];ord.push(e[1])}else seen[e[1]][1]=d}c+='<div class="'+(e?'c'+e[0]:w?'we':'')+'">'+d+(e&&e[0]!="g"?'<small>'+e[1]+'</small>':'')+'</div>'}
+var lst=ord.map(function(l){var a=seen[l];return (a[0]==a[1]?a[0]:a[0]+"–"+a[1])+". "+MN[m].toLowerCase()+" — "+l}).join("<br>");
+return head("Календар","Календар образовно-васпитног рада за школску 2026/27. годину.")+'<div class="box"><div class="nav2"><button class="chip" onclick="mv(-1)">←</button><h3>'+MN[m]+' '+y+'.</h3><button class="chip" onclick="mv(1)">→</button></div>'+(i>=0&&i<10?'<p class="note">Наставних дана у месецу: <b>'+NAST[i]+'</b></p>':'')+'<div class="cal">'+["П","У","С","Ч","П","С","Н"].map(function(x){return '<div class="h">'+x+'</div>'}).join("")+c+'</div>'+(lst?'<p><b>'+lst+'</b></p>':'')+'<div class="lg"><span><i style="background:var(--ink)"></i>државни празник</span><span><i style="background:var(--c2)"></i>верски празник*</span><span><i style="background:var(--c1)"></i>без наставе / крај полугодишта</span><span><i style="border-style:dashed"></i>празник радно</span><span><i style="background:var(--c4)"></i>дани за испите</span><span><i style="background:var(--c3)"></i>недеља сећања</span><span><i style="background:var(--bg)"></i>распуст / викенд</span></div></div><div class="facts"><div><b>84</b><small>наставна дана, 1. полугодиште</small></div><div><b>96</b><small>наставних дана, 2. полугодиште</small></div></div><p class="note" style="margin-top:14px">Дани означени словом Е (17. мај — 25. јун) предвиђени су за посету ученика изложби „EXPO 2027 Београд“. Датуми су прочитани са табеларног прегледа; пре објаве проверити са оригиналом. Календар такмичења: <a href="'+SITE+'kalendar-ministarstva/">страница Календара</a>.</p>'};
+function mv(d){var i=Math.max(0,Math.min(9,(S.y-2026)*12+S.m-8+d))+8;S.y=2026+Math.floor(i/12);S.m=i%12;go()}
+function mvOld(d){S.m+=d;if(S.m>11){S.m=0;S.y++}if(S.m<0){S.m=11;S.y--}go()}
+function go(keep){var h=(location.hash||"#pocetna").slice(1);if(!V[h])h="pocetna";
+document.getElementById("nav").innerHTML=PAGES.map(function(p){return '<a href="#'+p[0]+'"'+(p[0]==h?' class="on"':'')+'>'+p[1]+'</a>'}).join("");
+document.getElementById("app").innerHTML=V[h]();
+if(keep){var q=document.getElementById("q");if(q){q.focus();q.setSelectionRange(q.value.length,q.value.length)}}else window.scrollTo(0,0)}
+window.addEventListener("hashchange",function(){S.q="";go()});go();
+</script>
+</body>
+</html>
